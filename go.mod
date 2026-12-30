@@ -1,6 +1,6 @@
 module github.com/gtopper/postto
 
-go 1.21
+go 1.22
 
 require (
 	github.com/pkg/errors v0.9.1
@@ -8,7 +8,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.1.0 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/klauspost/compress v1.17.6 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 )
